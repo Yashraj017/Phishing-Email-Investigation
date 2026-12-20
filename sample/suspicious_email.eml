@@ -1,0 +1,30 @@
+﻿From: Microsoft Account Security <security@micros0ft-example.test>
+To: employee@company.example
+Reply-To: support@account-check.example.test
+Return-Path: <bounce@micros0ft-example.test>
+Subject: Urgent: Your Account Will Be Suspended
+Date: Fri, 18 Dec 2026 10:30:00 +0530
+Message-ID: <training-20261218-001@micros0ft-example.test>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Received: from mail.micros0ft-example.test (mail.micros0ft-example.test [192.0.2.25]) by mx.company.example with ESMTP id TRAINING001; Fri, 18 Dec 2026 10:30:00 +0530
+Authentication-Results: mx.company.example; spf=fail smtp.mailfrom=micros0ft-example.test; dkim=fail header.d=micros0ft-example.test; dmarc=fail header.from=micros0ft-example.test
+
+Dear Employee,
+
+We detected unusual activity associated with your Microsoft account.
+
+Your account is scheduled for suspension unless you complete the verification process immediately.
+
+Please verify your account using the link below:
+
+https://micros0ft-example.test/verify
+
+If you have questions, reply to support@account-check.example.test.
+
+Failure to complete verification may result in temporary account restrictions.
+
+Regards,
+Microsoft Account Security Team
+
+This is a simulated cybersecurity training email.

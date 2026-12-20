@@ -1,0 +1,17 @@
+﻿============================================================
+       EMAIL AUTHENTICATION ANALYSIS
+============================================================
+
+Reported authentication results:
+SPF: FAIL
+Observation: Authentication failure reported.
+DKIM: FAIL
+Observation: Authentication failure reported.
+DMARC: FAIL
+Observation: Authentication failure reported.
+
+============================================================
+IMPORTANT:
+These results are reported by the sample header.
+They are not independently verified.
+============================================================

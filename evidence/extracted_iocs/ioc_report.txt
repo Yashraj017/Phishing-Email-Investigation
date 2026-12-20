@@ -1,0 +1,69 @@
+PHISHING EMAIL IOC INVESTIGATION
+============================================================
+
+Type: Sender Email
+Value: security@micros0ft-example.test
+Context: From header
+Assessment: Suspicious identity
+Validation: Fabricated training address
+------------------------------------------------------------
+Type: Sender Domain
+Value: micros0ft-example.test
+Context: From header
+Assessment: Lookalike naming pattern
+Validation: Uses zero instead of letter o
+------------------------------------------------------------
+Type: Reply-To Email
+Value: support@account-check.example.test
+Context: Reply-To header
+Assessment: Domain mismatch
+Validation: Fabricated training address
+------------------------------------------------------------
+Type: Reply-To Domain
+Value: account-check.example.test
+Context: Reply-To header
+Assessment: Different from sender domain
+Validation: Fabricated training domain
+------------------------------------------------------------
+Type: Return-Path
+Value: bounce@micros0ft-example.test
+Context: Return-Path header
+Assessment: For investigation
+Validation: Fabricated training address
+------------------------------------------------------------
+Type: URL
+Value: https://micros0ft-example.test/verify
+Context: Email body
+Assessment: Suspicious training URL
+Validation: Do not visit; reserved .test domain
+------------------------------------------------------------
+Type: URL Domain
+Value: micros0ft-example.test
+Context: Extracted URL
+Assessment: Brand impersonation pattern
+Validation: Reserved training domain
+------------------------------------------------------------
+Type: IP Address
+Value: 192.0.2.25
+Context: Received header
+Assessment: Documentation address
+Validation: 192.0.2.0/24 is reserved for documentation
+------------------------------------------------------------
+Type: Authentication
+Value: SPF=FAIL
+Context: Authentication-Results header
+Assessment: Reported failure
+Validation: Simulated result; not independently verified
+------------------------------------------------------------
+Type: Authentication
+Value: DKIM=FAIL
+Context: Authentication-Results header
+Assessment: Reported failure
+Validation: Simulated result; not independently verified
+------------------------------------------------------------
+Type: Authentication
+Value: DMARC=FAIL
+Context: Authentication-Results header
+Assessment: Reported failure
+Validation: Simulated result; not independently verified
+------------------------------------------------------------

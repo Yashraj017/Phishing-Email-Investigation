@@ -1,0 +1,26 @@
+﻿============================================================
+       PHISHING EMAIL HEADER ANALYSIS
+============================================================
+
+EMAIL HEADER INFORMATION
+From: Microsoft Account Security <security@micros0ft-example.test>
+To: employee@company.example
+Reply-To: support@account-check.example.test
+Return-Path: <bounce@micros0ft-example.test>
+Subject: Urgent: Your Account Will Be Suspended
+Date: Fri, 18 Dec 2026 10:30:00 +0530
+Message-ID: <training-20261218-001@micros0ft-example.test>
+
+============================================================
+EMAIL ROUTING INFORMATION
+============================================================
+from mail.micros0ft-example.test (mail.micros0ft-example.test [192.0.2.25]) by mx.company.example with ESMTP id TRAINING001; Fri, 18 Dec 2026 10:30:00 +0530
+
+============================================================
+EMAIL AUTHENTICATION RESULTS
+============================================================
+mx.company.example; spf=fail smtp.mailfrom=micros0ft-example.test; dkim=fail header.d=micros0ft-example.test; dmarc=fail header.from=micros0ft-example.test
+
+============================================================
+HEADER ANALYSIS COMPLETED
+============================================================

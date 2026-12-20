@@ -1,0 +1,12 @@
+﻿Indicator Type,Value,Context,Assessment,Validation
+Sender Email,security@micros0ft-example.test,From header,Suspicious identity,Fabricated training address
+Sender Domain,micros0ft-example.test,From header,Lookalike naming pattern,Uses zero instead of letter o
+Reply-To Email,support@account-check.example.test,Reply-To header,Domain mismatch,Fabricated training address
+Reply-To Domain,account-check.example.test,Reply-To header,Different from sender domain,Fabricated training domain
+Return-Path,bounce@micros0ft-example.test,Return-Path header,For investigation,Fabricated training address
+URL,https://micros0ft-example.test/verify,Email body,Suspicious training URL,Do not visit; reserved .test domain
+URL Domain,micros0ft-example.test,Extracted URL,Brand impersonation pattern,Reserved training domain
+IP Address,192.0.2.25,Received header,Documentation address,192.0.2.0/24 is reserved for documentation
+Authentication,SPF=FAIL,Authentication-Results header,Reported failure,Simulated result; not independently verified
+Authentication,DKIM=FAIL,Authentication-Results header,Reported failure,Simulated result; not independently verified
+Authentication,DMARC=FAIL,Authentication-Results header,Reported failure,Simulated result; not independently verified
